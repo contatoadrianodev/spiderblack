@@ -1,0 +1,40 @@
+# Maven
+target/
+*.class
+*.jar
+!*-shaded.jar
+
+# IDE
+.idea/
+*.iml
+.eclipse/
+.settings/
+.project
+.classpath
+*.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# SpiderBlack — dados locais (não subir ao GitHub)
+*.db
+*.db-wal
+*.db-shm
+~/.spiderblack/
+
+# Logs
+*.log
+logs/
+
+# Evidências (NUNCA subir evidências forenses!)
+*.dd
+*.img
+*.E01
+*.raw
+*.aff
+*.vmdk
+evidence/
+output/
+iped-output/
